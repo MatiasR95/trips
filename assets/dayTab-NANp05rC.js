@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{mn as t}from"./icons-BHa0QG-v.js";var n=e(t(),1),r=`plan`,i=r,a=new Set;function o(e){e!==i&&(i=e,a.forEach(e=>e()))}function s(){return(0,n.useSyncExternalStore)(e=>(a.add(e),()=>a.delete(e)),()=>i)}export{o as n,s as r,r as t};
